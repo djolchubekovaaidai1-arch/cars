@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.form {
+    width: 600px;
+    margin: auto;
+    height: 300px;
+    border-radius: 10;
+    border: 1px solid black;
+    padding: 5px;
+    display: none;
+}
+
+.form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.form button {
+    background-color: black;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 6px;
+    border: none;
+    float: right;
+    cursor: pointer;
+}
+
+body {
+    padding: 30px;
+}
